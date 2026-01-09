@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build / sim outputs
+sim_build/
+vbuild/
+*.vcd
+*.fst
+results.xml
+dump.vcd
+
+# macOS
+.DS_Store
